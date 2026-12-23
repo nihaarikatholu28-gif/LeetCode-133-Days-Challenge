@@ -1,2 +1,2 @@
 # LeetCode-133-Days-Challenge
-Till now completed 30th day of 133 days challenge
+Till now completed 31st day of 133 days challenge
